@@ -18,4 +18,4 @@ The example is based on the first validation case presented in Annex CC of DIN E
 
 **Reference**
 
-Ferreira, J., Franssen, J.M., Gamba, A., and Gernay, T. (2017). Validation of SAFIR through DIN EN 1992-1-2 NA: Comparison of the results for the examples presented in Annex CC. University of Liège. https://hdl.handle.net/2268/208197
+Ferreira, J., Franssen, J.M., Gernay, T, Gamba, A.. (2017). Validation of SAFIR through DIN EN 1992-1-2 NA: Comparison of the results for the examples presented in Annex CC. University of Liège. https://hdl.handle.net/2268/208197
