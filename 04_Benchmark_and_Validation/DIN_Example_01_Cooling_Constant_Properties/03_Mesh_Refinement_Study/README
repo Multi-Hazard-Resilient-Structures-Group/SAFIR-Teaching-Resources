@@ -1,1 +1,6 @@
-Files for mesh refinement study
+These files are used to assess the effect of the mesh (spatial discretization) on the thermal analysis results. 
+The reference problem is from Annex CC of DIN EN 1992-1-2 NA (Example 1) and is described in the base case folder.
+
+The files named DIN1_5_2 assess the influence of the number of nodes.
+The files named DIN1_5_4 assess the influence of distorted meshes.
+The files named DIN1_5_5 assess the influence of unstructured meshes.
