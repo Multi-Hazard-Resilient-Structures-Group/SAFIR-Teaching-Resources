@@ -1,0 +1,46 @@
+Safir_Static_2D_Analysis
+
+      NNODE     3
+      NDIM    2
+   NDOFMAX    3
+    STATIC   PURE_NR
+     NLOAD       1
+   OBLIQUE    0 
+  COMEBACK  1.0
+      NMAT    1
+  ELEMENTS
+      BEAM    1     1
+        NG 2
+    NFIBER    400
+  END_ELEM
+     NODES
+      NODE     1 1.00000000E-001 0.00000000E+000 0.00000000E+000
+      NODE     2 0.00000000E+000 0.00000000E+000 0.00000000E+000
+      NODE     3 5.00000000E-002 0.00000000E+000 0.00000000E+000
+ FIXATIONS
+     BLOCK    1   NO   F0   NO
+     BLOCK    2   F0   F0   NO
+   END_FIX
+ NODOFBEAM
+section600.tem
+ TRANSLATE    1    1
+END_TRANS
+      ELEM   1    2    3    1    1
+PRECISION 1.0e-3
+     LOADS
+   FUNCTION F1
+  NODELOAD      1  0.00e+00  0.00e+00  0.00e+00
+  END_LOAD
+ MATERIALS
+STEELEC3
+           2.10e+11   3.00e-01   3.55e+08  1200.   0.
+      TIME
+      60.0     1800.0   120.
+   ENDTIME
+     EPSTH
+IMPRESSION
+ TIMEPRINT
+    1800.0     1800.0
+END_TIMEPR
+PRINTREACT
+   PRINTMN
